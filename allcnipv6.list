@@ -698,7 +698,9 @@ payload:
   - IP-CIDR6,2406:840:feed::/48
   - IP-CIDR6,2406:840:fef2::/47
   - IP-CIDR6,2406:840:fef4::/46
-  - IP-CIDR6,2406:840:fef8::/45
+  - IP-CIDR6,2406:840:fef8::/46
+  - IP-CIDR6,2406:840:fefc::/47
+  - IP-CIDR6,2406:840:fefe::/48
   - IP-CIDR6,2406:840:ff00::/43
   - IP-CIDR6,2406:840:ff80::/43
   - IP-CIDR6,2406:1080::/48
@@ -1681,8 +1683,7 @@ payload:
   - IP-CIDR6,2a13:a5c3:ff50::/44
   - IP-CIDR6,2a13:a5c5::/48
   - IP-CIDR6,2a13:aac4:f000::/44
-  - IP-CIDR6,2a13:b487:1200::/44
-  - IP-CIDR6,2a13:b487:1220::/43
+  - IP-CIDR6,2a13:b487:1200::/42
   - IP-CIDR6,2a13:e5c0:ee02::/48
   - IP-CIDR6,2a14:5f04::/30
   - IP-CIDR6,2a14:67c1:b500::/40
